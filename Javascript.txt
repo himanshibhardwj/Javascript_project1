@@ -1,0 +1,197 @@
+Javascript is liberal bxz vo km se km error throw krti hai 
+
+
+A variable points to a specific memory address that stores a value.
+
+
+JavaScript has seven primitive data types
+NSBNSBU
+
+
+A string represents a sequence of characters and can be enclosed in either single (') or double (") quotes.
+Note that strings are immutable, which means once they are created, they cannot be changed.
+
+
+Note that when reassigning a variable, you do not use the let keyword again.
+
+
+variableOne  --> Camel Case 
+
+
+When you declare a variable without initializing it, it is considered uninitialized.
+and jb hm usko console krate hai toh undefined output aata h
+
+
+
+An array is a non-primitive data type that can hold a series of values.
+Arrays are denoted using square brackets ([]).
+
+
+Non primitive datatype hold complex data than primitive data type
+
+
+order of values in an array is important
+
+
+Arrays are considered mutable. This means you can change the value at an index directly.
+
+
+you can use of the .length property of an array - this returns the number of elements in the array.
+
+
+last element of array :--> array[array.length - 1]
+
+
+A method in JavaScript is a function that's associated with certain values or objects.
+
+
+push method : push a value to the end of an array. 
+pop method : .pop() method. It removes the last element from an array
+
+
+const variable also cannot be uninitialized
+
+
+For loop:
+for (iterator; condition; iteration) {
+  logic;
+}
+
+
+
+set of rules to while writing javascript code and that set of rules is called syntax
+
+
+literal: is a fixed value
+
+
+var is globally scoped  and it is updated and redeclare
+let and const are block scoped
+
+let value can be updated but not redeclared
+const value can not be updated and redeclare
+
+
+
+Dynamic type :: Hm variable ka type run time p change kr skte h
+Statically type : isme hme declare krna hota hai konse type ki value use kr re h
+
+Javascript is dynamically typed language 
+
+
+let a = 5;
+a = "Javascript"
+console.log(a);
+//Javascript 
+
+
+
+var a = 8;
+var -- Keyword 
+a  -- identifier
+8 -- literal
+
+
+
+Javascript is case sensitive language 
+Ex: JavaScript and javascript are two different variable
+
+
+
+aaj k time m we use let keyword or const to declare variable
+
+
+
+es6 or ecmascript or Modern javascript
+
+
+
+var a = 5;
+var a = 6; 
+no error but let m error aata
+
+
+
+datatype : kis variable k ander kis type ka data store krte hai 
+
+
+
+
+(typeof ) -- typeof yeh btayega ki kis type ka variable hai mtlb uska datatype btayega
+
+let a; 
+OR 
+let a= undefined;
+
+
+output : dono ka type undefined hi aayega
+
+
+
+
+objects is non-primitive datatype
+store key value pairs
+
+
+
+add new key value in objects  
+const a1 = {
+  name : "JavaScript"
+}
+a1["sub"] = "prgm "
+
+console.log(a1);
+
+
+
+
+Exponential operator
+let a = 5
+let b = 4
+console.log(a**b);
+output:: 5*5*5*5
+
+
+
+console.log(a++);  --> 5
+console.log(a) --> 6 
+
+console.log(++a) --> 6
+
+
+++a --> yeh pehle increment krega 
+a++ --> yeh pehle print krega or fir baad m increment
+
+
+
+let a= 10 
+let b = 4
+console.log(++a)
+console.log(a++)
+console.log(a--)
+console.log(--a)
+
+11
+11   -- iske baad to a ki value 12 ho jaayegi
+12 
+10
+
+
+
+
+
+&& -- yeh sbhi conditions ko dekhta hai agr ssbhi true to true return krega 
+|| -- yeh sirf ek ko dekhta hai agr koi bhi ek true hai toh true hoga 
+
+
+
+
+agr hm prompt krnge toh uski value hmesha string aayegi 
+
+
+
+ParseInt()  -- to convert number to string
+
+
+
+

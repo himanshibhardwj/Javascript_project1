@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.css" />
+    <link rel="stylesheet" href="./cart_product.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+
+<!-- Top-Sectn -->
+
+<div class="d-flex bg-dark text-white justify-content-between p-2 top_sectn">
+    <div class="mx-auto sign_para">
+        <p>Sign up and get 20% off to your first order. <a href="#" class="text-white signUp">Sign Up
+                Now</a></p>
+    </div>
+    <span class="mx-5"><i class="fa fa-times" aria-hidden="true"></i></span>
+</div>
+
+
+<!-- Navbar -->
+
+<div class="top_navbar">
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-white p-3">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold fs-4 mx-5" href="/cart_product.html">SHOP.CO</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Shop
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#">Shoes</a></li>
+                                <li><a class="dropdown-item" href="#">Clothes</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">On Sale</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/index.html">New Arrivals</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/index.html">Brands</a>
+                        </li>
+
+
+                    </ul>
+                    <div class= "top-sctn">
+                    <input type="text" placeholder="search for Product">
+                        <a href="#" class="text-dark mx-3"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <a class="text-dark "><i class="fa-solid fa-user"></i></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+
+<!-- breadcrumb -->
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page"><a href="#">Cart</a></li>
+    </ol>
+</nav>
+
+
+<div class="cart_sectn">
+    <section class="container">
+        <div>
+            <h2>YOUR CART</h2>
+        </div>
+        
+        <div class="prdct_cntent">
+        <div class="row">
+        <div class="col-lg-7 ">
+            <div class="prdct_cart_sctn">
+            <div class="prodct_cart">
+                    <div class="imge_1">
+                        <img src="./assets/images/Frame 38.png">
+                    </div>
+                    <div class="crt_cntnt mx-2">
+                    <div class="cart_cnt">
+                        <div class="tshrt_name">
+                            <h3>Gradient Graphic T-shirt</h3>
+                        </div>
+                        <div class="prdct_dtal">
+                            <span>Size: large</span>
+                            <span>Color: white</span>
+                            <h4>$145</h4>
+                        </div>
+                    </div>
+                    <div class="cart_cnt_1">
+                        <span><i class="fa-solid fa-trash"></i></span>
+                        <div class="btn" id="count">
+                            <span id="mns">-</span>
+                            <span id="one">1</span>
+                            <span id="pls">+</span>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <hr>
+            <div class="prodct_cart">
+                    <div class="imge_1">
+                        <img src="./assets/images/Frame 38.png">
+                    </div>
+                    <div class="crt_cntnt mx-2">
+                    <div class="cart_cnt">
+                        <div class="tshrt_name">
+                            <h3>Gradient Graphic T-shirt</h3>
+                        </div>
+                        <div class="prdct_dtal">
+                            <span>Size: large</span>
+                            <span>Color: white</span>
+                            <h4>$145</h4>
+                        </div>
+                    </div>
+                    <div class="cart_cnt_1">
+                        <span><i class="fa-solid fa-trash"></i></span>
+                        <div class="btn" id="count">
+                            <span id="mns">-</span>
+                            <span id="one">1</span>
+                            <span id="pls">+</span>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <hr>
+            <div class="prodct_cart">
+                    <div class="imge_1">
+                        <img src="./assets/images/Frame 38.png">
+                    </div>
+                    <div class="crt_cntnt mx-2">
+                    <div class="cart_cnt">
+                        <div class="tshrt_name">
+                            <h3>Gradient Graphic T-shirt</h3>
+                        </div>
+                        <div class="prdct_dtal">
+                            <span>Size: large</span>
+                            <span>Color: white</span>
+                            <h4>$145</h4>
+                        </div>
+                    </div>
+                    <div class="cart_cnt_1">
+                        <span><i class="fa-solid fa-trash"></i></span>
+                        <div class="btn" id="count">
+                            <span id="mns">-</span>
+                            <span id="one">1</span>
+                            <span id="pls">+</span>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+        </div>
+        </div>
+        <div class="col-lg-5">
+            <div class="order_summary">
+            <div class="odr_smry">
+            <h4>Order Summary</h4>
+            <div class="prce_info">
+                <div class="prce_1">
+                    <span>Subtotal</span>
+                    <span>$565</span>
+                </div>
+                <div class="prce_1">
+                    <span>Discount</span>
+                    <span>$-113</span>
+                </div>
+                <div class="prce_1">
+                    <span>Delivery Fee</span>
+                    <span>$15</span>
+                </div>
+            </div>
+            <hr>
+            <div class="total">
+                <span>Total</span>
+                <span>$467</span>
+            </div>
+            </div>
+            <div class="prmo-code">
+                <input placeholder="Add Promo Code">
+                <button>Apply</button>
+            </div>
+            <div class="chckot">
+                <button>Go to Checkout <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+        </div>
+        </div>
+    </div>
+    </section>
+</div>
+
+
+
+<div class="news">
+    <section class="container">
+        <div class="news_letter">
+            <div class="row">
+                <div class="col-lg-6 col-sm-12">
+                    <div class="offer_cntnt">
+                        <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-sm-12">
+                    <div class="email_button">
+                        <div class="email_input">
+                            <input type="text" placeholder="Enter your email address" name="email">
+                        </div>
+                        <div class="subs_button">
+                            <button>Subscribe to Newsletter</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+</div>
+
+
+<div class="footer_section">
+    <section class="container">
+        <div class="footr_sctn d-flex">
+            <div class="row">
+                <div class="col-lg-3 col-12">
+                    <div class="footr_sctn_1">
+                        <h3>
+                            SHOP.CO
+                        </h3>
+                        <p>We have clothes that suits your style and which you’re proud to wear. From women
+                            to
+                            men.
+                        </p>
+                        <div class="icons">
+                            <ul class="list-unstyled d-flex gap-2">
+                                <li><a><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a><i class="fa-brands fa-instagram"></i></a></li>
+                                <li><a><i class="fa-brands fa-github"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-6">
+                    <div class="footr_sctn_1">
+                        <h4>COMPANY</h4>
+                        <div>
+                            <ul class="list-unstyled">
+                                <li><a href="#">About</a></li>
+                                <li><a href="#">Features</a></li>
+                                <li><a href="#">Works</a></li>
+                                <li><a href="#">Career</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <div class="footr_sctn_1">
+                        <h4>HELP</h4>
+                        <div>
+                            <ul class="list-unstyled">
+                                <li><a href="#">Customer Support</a></li>
+                                <li><a href="#">Delivery Details</a></li>
+                                <li><a href="#">Terms & Conditions</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <div class="footr_sctn_1">
+                        <h4>FAQ</h4>
+                        <div>
+                            <ul class="list-unstyled">
+                                <li><a href="#">Account</a></li>
+                                <li><a href="#">Manage Deliveries</a></li>
+                                <li><a href="#">Orders</a></li>
+                                <li><a href="#">Payments</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <div class="footr_sctn_1">
+                        <h4>RESOURCES</h4>
+                        <div>
+                            <ul class="list-unstyled">
+                                <li><a href="#">Free eBooks</a></li>
+                                <li><a href="#">Development Tutorial</a></li>
+                                <li><a href="#">How to - Blog</a></li>
+                                <li><a href="#">Youtube Playlist</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+
+        <div class="col-lg-12 d-flex">
+            <div class="shop_img">
+                <div>
+                    <span>Shop.co © 2000-2023, All Rights Reserved</span>
+                </div>
+                <div class="d-flex badges">
+                    <img src="./assets/images/Badge.png">
+                    <img src="./assets/images/Badge (1).png">
+                    <img src="./assets/images/Badge (2).png">
+                    <img src="./assets/images/Badge (3).png">
+                    <img src="./assets/images/Badge (4).png">
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
